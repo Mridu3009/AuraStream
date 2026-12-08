@@ -1,0 +1,30 @@
+
+{
+  "manifest_version": 3,
+  "name": "AuraStream",
+  "version": "1.0.0",
+  "description": "An experimental spatial-audio interface for exploring webpage structure.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "AuraStream"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
