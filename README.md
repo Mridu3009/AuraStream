@@ -108,12 +108,6 @@ AuraStream is intended to complement existing accessibility technologies, not re
 - Conduct usability studies with blind and low-vision participants.
 - Investigate more expressive spatial-audio representations.
 
-## Author
 
-**Mridu**
-
-GitHub: https://github.com/Mridu3009
-
----
 
 *AuraStream is an independent experimental project exploring accessible interaction design through auditory interfaces.*
